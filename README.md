@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=7%2B+years+building+production+AI+systems;LLM+Orchestration+%7C+GPU+Render+Pipelines;NestJS+%7C+FastAPI+%7C+Blender+%7C+AWS;Shipping+systems+that+scale+to+100k%2B+users" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=7%2B+years+shipping+production+AI+systems;LLM+Orchestration+%7C+GPU+Render+Pipelines;Blender+Plugin+Dev+%7C+NestJS+%7C+FastAPI;From+0+%E2%86%92+100k+users+%E2%80%94+I+build+systems+that+scale" alt="Typing SVG"/>
 </p>
 
 ---
@@ -29,22 +29,22 @@
 class RazaAhmed:
     name       = "Raza Ahmed"
     title      = "Senior AI Systems Engineer & 3D Tech Lead"
-    location   = "Pakistan 🇵🇰"
+    location   = "India 🇮🇳"
     experience = "7+ years in production systems"
 
     focus = [
         "LLM Orchestration & Agentic AI Pipelines",
         "Serverless GPU Render Pipelines (Blender / ComfyUI)",
         "Scalable Backends — NestJS · FastAPI · Node.js",
-        "Blender Plugin Development & 3D Automation",
+        "Blender Extension Development & 3D Automation",
         "Social Platforms at Scale — AWS ECS Fargate + Cloudflare R2",
     ]
 
     shipped = {
-        "production_systems" : 10,
-        "ai_pipelines"       : 6,
+        "production_systems" : 12,
+        "ai_pipelines"       : 7,
         "3d_pipelines"       : 4,
-        "clients_served"     : 15,
+        "clients_served"     : 18,
     }
 
     currently_building = "Hudood — Islamic social platform targeting 100k+ active users"
@@ -54,14 +54,16 @@ class RazaAhmed:
 
 ## 🔥 Featured Projects
 
-| Project | Stack | Description |
-|:---|:---|:---|
-| [🤖 Hudood Bot](https://github.com/Thiccarrdo02/Hudood_Bot) | TypeScript · NestJS · LLM | AI moderation engine & Islamic assistant bot |
-| [🧠 LLM Router](https://github.com/Thiccarrdo02/llm-router) | Python · FastAPI · Redis | Multi-provider LLM routing with cost optimization & semantic cache |
-| [⚙️ Blender GPU Pipeline](https://github.com/Thiccarrdo02/blender-gpu-pipeline) | Python · AWS ECS · Blender | Serverless GPU render orchestration — 500k+ frames rendered |
+| Project | Stack | What It Does |
+|:--------|:------|:-------------|
+| [🤖 Hudood Bot](https://github.com/Thiccarrdo02/Hudood_Bot) | TypeScript · NestJS · GPT-4o | Islamic platform AI assistant + moderation engine |
+| [🧠 LLM Router](https://github.com/Thiccarrdo02/llm-router) | Python · FastAPI · Redis | Multi-provider LLM routing with semantic cache + cost optimization |
+| [⚙️ Blender GPU Pipeline](https://github.com/Thiccarrdo02/blender-gpu-pipeline) | Python · AWS ECS · Blender | Serverless GPU render orchestration — 500k+ frames |
+| [🎨 3D Asset Pipeline](https://github.com/Thiccarrdo02/3d-asset-pipeline) | Node.js · Python · Rodin AI | AI→Blender automated GLB production for 1000s of e-commerce SKUs |
+| [🔌 InHouse Blender Plugin](https://github.com/Thiccarrdo02/inhouse-blender-plugin) | Python · bpy · Blender 4.2+ | Data-driven visualization authoring tool with 257-product taxonomy |
+| [💬 SIG AI Chatbot](https://github.com/Thiccarrdo02/sig-ai-chatbot) | TypeScript · GPT-4o-mini | Production lead qualification system — live on Instagram DM |
+| [📡 Brand Social Intelligence](https://github.com/Thiccarrdo02/brand-social-intelligence) | Python · FastAPI · React | Multi-platform social listening with LLM sentiment analysis |
 | [🎵 Threeainc Audio Studio](https://github.com/Thiccarrdo02/Threeainc-Audio-Studio) | TypeScript · Audio AI | AI-powered audio production & cloud sync suite |
-| [📊 Credits Tracker](https://github.com/Thiccarrdo02/Threezinc-Credits-Tracker) | TypeScript · Full-stack | Real-time credit & subscription management dashboard |
-| [🎯 Operation Dashboard](https://github.com/Thiccarrdo02/Operation-Dashboard) | JavaScript · React | Live operations monitoring system with real-time alerts |
 
 ---
 
@@ -115,22 +117,22 @@ class RazaAhmed:
 > **Scaling an Islamic social network from 0 → 100k active users**
 
 ```
-  ┌─ Client Apps ──────────────────────────────────────────┐
-  │  React Native App  +  Next.js Web                      │
-  └────────────────────────┬───────────────────────────────┘
-                           │
-  ┌─ Gateway ─────────────▼────────────────────────────────┐
-  │  Cloudflare CDN  +  API Gateway                        │
-  └────────────────────────┬───────────────────────────────┘
-                           │
-  ┌─ Microservices ────────▼────────────────────────────────┐
-  │  NestJS Users  ·  NestJS Posts  ·  NestJS AI/Bot       │
-  │  Media Service (Cloudflare R2)                         │
-  └────────────────────────┬───────────────────────────────┘
-                           │
-  ┌─ Data Layer ──────────▼────────────────────────────────┐
-  │  PostgreSQL (RDS)  +  Redis Cluster                    │
-  └────────────────────────────────────────────────────────┘
+  ┌─ Client Apps ─────────────────────────────────────────────┐
+  │  React Native App  +  Next.js Web                         │
+  └───────────────────────┬───────────────────────────────────┘
+                          │
+  ┌─ Gateway ────────────▼────────────────────────────────────┐
+  │  Cloudflare CDN  +  API Gateway                           │
+  └───────────────────────┬───────────────────────────────────┘
+                          │
+  ┌─ Microservices ───────▼────────────────────────────────────┐
+  │  NestJS Users  ·  NestJS Posts  ·  NestJS AI/Bot          │
+  │  Media Service (Cloudflare R2)                            │
+  └───────────────────────┬───────────────────────────────────┘
+                          │
+  ┌─ Data Layer ─────────▼────────────────────────────────────┐
+  │  PostgreSQL (RDS)  +  Redis Cluster                       │
+  └───────────────────────────────────────────────────────────┘
 
   Deploy: AWS ECS Fargate  ·  Target: 100k+ concurrent users
 ```
@@ -139,26 +141,26 @@ class RazaAhmed:
 
 ## 🌱 Open Source
 
-- 🧠 Author — **[llm-router](https://github.com/Thiccarrdo02/llm-router)**: Intelligent multi-provider LLM routing engine
+- 🧠 Author — **[llm-router](https://github.com/Thiccarrdo02/llm-router)**: Multi-provider LLM routing engine
 - ⚙️ Author — **[blender-gpu-pipeline](https://github.com/Thiccarrdo02/blender-gpu-pipeline)**: Serverless GPU render orchestration
-- 🔧 Contributor to LangChain — custom retrieval chain optimizations
-- 🤝 Active in NestJS & FastAPI communities
+- 🎨 Author — **[3d-asset-pipeline](https://github.com/Thiccarrdo02/3d-asset-pipeline)**: AI→Blender e-commerce 3D automation
+- 🔌 Author — **[inhouse-blender-plugin](https://github.com/Thiccarrdo02/inhouse-blender-plugin)**: Blender 4.2+ visualization extension
 
 ---
 
 ## 📫 Let's Connect
 
 <p align="center">
-  <b>Open to: Collaborations · AI/3D Consulting · Interesting Projects</b>
+  <b>Open to: Consulting · Full-Time · AI/3D Collaborations · Interesting Projects</b>
   <br/><br/>
   <a href="https://raza-portfolio-six.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐 Portfolio-raza--portfolio.vercel.app-A78BFA?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/🌐_Portfolio-raza--portfolio.vercel.app-A78BFA?style=for-the-badge"/>
   </a>
   <a href="https://www.linkedin.com/in/raza-ahmed-33804824b/">
-    <img src="https://img.shields.io/badge/💼 LinkedIn-Raza Ahmed-0077B5?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/💼_LinkedIn-Raza_Ahmed-0077B5?style=for-the-badge"/>
   </a>
   <a href="mailto:raza.blend@gmail.com">
-    <img src="https://img.shields.io/badge/📧 Email-raza.blend@gmail.com-EA4335?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/📧_Email-raza.blend@gmail.com-EA4335?style=for-the-badge"/>
   </a>
 </p>
 

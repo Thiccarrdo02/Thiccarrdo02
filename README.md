@@ -7,6 +7,7 @@ I find the slow step in a team's work, then build and hand over the tool that re
 ## What I build
 
 - **Blender add-ons and pipelines:** bpy tools, headless and batch GPU rendering, product photo to GLB
+- **3D and animation:** props, characters and environments for real-time use, and an animated video that passed 80 million views
 - **ComfyUI workflows:** product photos, custom LoRA models, image and video
 - **AI tools:** LLM agents, retrieval (RAG), and the backends and web apps around them
 

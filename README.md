@@ -29,4 +29,4 @@ Python, Blender (bpy), ComfyUI, FastAPI, Docker, RunPod, TypeScript, Node.js, Re
 
 ## Contact
 
-Open to remote contract work: [raza.blend@gmail.com](mailto:raza.blend@gmail.com) | [Portfolio](https://raza-portfolio-six.vercel.app/) | [Resume](https://raza-portfolio-six.vercel.app/resume/) | [LinkedIn](https://www.linkedin.com/in/raza-ahmed-33804824b/)
+[raza.blend@gmail.com](mailto:raza.blend@gmail.com) | [Portfolio](https://raza-portfolio-six.vercel.app/) | [Resume](https://raza-portfolio-six.vercel.app/resume/) | [LinkedIn](https://www.linkedin.com/in/raza-ahmed-33804824b/)
